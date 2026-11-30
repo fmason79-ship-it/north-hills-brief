@@ -1,5 +1,5 @@
 {
- "built": "2026-11-22",
+ "built": "2026-11-29",
  "towns": [
   "Franklin Park",
   "McCandless",
@@ -17,6 +17,12 @@
   "Food and drink"
  ],
  "issues": [
+  {
+   "n": 10,
+   "week": "2026-11-30",
+   "lead": "A shopping center at 1029 West View Park Dr in West View sold for $13,121,722, on one deed that also carried two neighboring commercial parcels and a vacant lot in Ross.",
+   "pdf": "https://northhillsbrief.com/issues/weekly-docket-010.pdf"
+  },
   {
    "n": 9,
    "week": "2026-11-23",
@@ -73,6 +79,222 @@
   }
  ],
  "items": [
+  {
+   "id": "d10-01",
+   "n": 10,
+   "towns": [
+    "McCandless"
+   ],
+   "kick": "Scheduled",
+   "topic": "Budgets and fees",
+   "g": "scheduled",
+   "d": "2026-12-02",
+   "t": "Tax rate hearing, Wed Dec 2",
+   "b": "Council holds a special meeting with a public hearing on the ordinance that sets the 2027 real estate tax, tentatively numbered 1579. The packet carries two drafts, one at 1.736 mills and one at 1.986 mills, against 1.236 mills now, and the motion on the agenda leaves the rate blank. The manager's Nov 18 memo says 1.986 mills would bring in about $2.1 million more and cost a home at the median assessed value of $193,000 another $144.75 a year. Both drafts are written to be enacted Dec 14. The memo puts the deficit in the proposed 2027 town budget at $5,411,076, to be covered from a fund balance it projects at $15,523,651 at the end of this year. With the proposed capital cuts, it says the deficit would fall to $2,606,734 at 1.736 mills or $1,904,562 at 1.986 mills, and that covering it with no cuts would take a rate of 3.14 mills.",
+   "s": "Agenda, manager's memo and two draft ordinances, Dec 2 special meeting",
+   "open": true,
+   "th": "mccandless-2027-budget",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d10-02",
+   "n": 10,
+   "towns": [
+    "Ross",
+    "West View"
+   ],
+   "kick": "Recorded Nov 10",
+   "topic": "Property that changed hands",
+   "g": "recorded",
+   "d": "2026-11-10",
+   "t": "Shopping center at 1029 West View Park Dr",
+   "b": "The county lists it as a community shopping center on about 12 acres. The same deed covers a small retail building at 1030 West View Park Dr, a commercial garage at 1031 West View Park Dr and about 2.5 acres of vacant land on Bellevue Rd in Ross, about 17.5 acres in all. The sale is dated Nov 10.",
+   "s": "County deed, recorded Nov 10; property types and lot sizes from the county assessment file",
+   "open": false,
+   "th": null,
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d10-03",
+   "n": 10,
+   "towns": [
+    "Ross"
+   ],
+   "kick": "Recorded Nov 9 and 13",
+   "topic": "Property that changed hands",
+   "g": "recorded",
+   "d": "2026-11-09",
+   "t": "Retail building and warehouse on Cemetery Ln",
+   "b": "A small retail building at 143 Cemetery Ln and a distribution warehouse at 145 Cemetery Ln sold together on one deed for $1,150,000, about 1 acre combined. The sale is dated Oct 21.",
+   "s": "County deed, recorded against the two parcels Nov 9 and Nov 13",
+   "open": false,
+   "th": null,
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d10-04",
+   "n": 10,
+   "towns": [],
+   "kick": "Note",
+   "topic": "Property that changed hands",
+   "g": "note",
+   "d": "2026-11-30",
+   "t": "Deeds recorded Nov 9 through Nov 18",
+   "b": "Both sales reached the county file after last week's issue. The county posts a deed record for each parcel, and their six records are among the 45 now posted for Nov 9 through Nov 13, up from 27 last week. None of the 24 deeds recorded Nov 16 through Nov 18 that the county has posted so far is a business property.",
+   "s": "County deeds, in the file as updated Nov 29",
+   "open": false,
+   "th": null,
+   "tl": "Six towns",
+   "ref": [
+    "d10-02",
+    "d10-03"
+   ],
+   "wk": false
+  },
+  {
+   "id": "d10-05",
+   "n": 10,
+   "towns": [
+    "McCandless",
+    "Ross"
+   ],
+   "kick": "Note",
+   "topic": "Food and drink",
+   "g": "note",
+   "d": "2026-11-30",
+   "t": "Liquor licenses and food permits",
+   "b": "In Ross, West Penn Food Marts applied to transfer a restaurant license into the township for Thompson Run Market, 333 Thompson Run Rd; on Oct 19, commissioners approved moving a license in from Pittsburgh for the store, draft minutes show. In McCandless, Allegheny County deposited North Park Golf Course's license in safekeeping, so seven licenses in the six towns are now in safekeeping. Riverstone Books & Cafe, 65 Blazier Dr, McCandless, received a county food permit Nov 25.",
+   "s": "PLCB filings and county food permits, both checked Nov 27",
+   "open": false,
+   "th": "ross-oct19",
+   "tl": "Six towns",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d10-06",
+   "n": 10,
+   "towns": [
+    "Shaler"
+   ],
+   "kick": "On the agenda",
+   "topic": "Councils and boards",
+   "g": "agenda",
+   "d": "2026-11-24",
+   "t": "Commissioners' committees, Nov 24",
+   "b": "The agendas carried a Gateway Engineers update on the 2024 to 2026 sanitary and storm sewer project, access control for the municipal building and Public Works garage, a drone presentation for budget consideration, and the Fall Run Park playground.",
+   "s": "Committee agendas, Nov 24",
+   "open": true,
+   "th": "shaler-committees-nov24",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d10-07",
+   "n": 10,
+   "towns": [
+    "Franklin Park"
+   ],
+   "kick": "On the agenda",
+   "topic": "Councils and boards",
+   "g": "agenda",
+   "d": "2026-11-18",
+   "t": "Borough Council, Nov 18",
+   "b": "The final agenda added introductions of Ordinance 698-2026, on e-bikes and other electric devices on borough property, and Ordinance 699-2026, on wireless facilities and on solar panels on residential accessory structures, plus a motion to approve a settlement agreement in a land use appeal. It dropped a motion to accept a CircleK Car Wash proposal. Draft minutes of the Nov 4 work session say the $500,000 grant for the Public Works building expires in August or September 2027, and the borough would need $100,000 more for a 60-by-40-foot building and retaining wall.",
+   "s": "Agenda as of Nov 17, Nov 18 regular meeting; Nov 4 work session minutes",
+   "open": true,
+   "th": "fp-public-works",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d10-08",
+   "n": 10,
+   "towns": [
+    "Franklin Park",
+    "McCandless",
+    "Ohio Township",
+    "Ross",
+    "Shaler",
+    "West View"
+   ],
+   "kick": "Note",
+   "topic": "Councils and boards",
+   "g": "note",
+   "d": "2026-11-30",
+   "t": "Minutes not posted yet",
+   "b": "Minutes haven't posted for Franklin Park's Nov 17 and 18, McCandless's Nov 9 and 23, Ohio Township's Nov 2, Ross's Nov 4, 16 and 19, Shaler's Nov 10, 12 and 24, or West View's Oct 14 and Nov 11 meetings.",
+   "s": "Town websites, collected Nov 27",
+   "open": false,
+   "th": "mccandless-2027-budget",
+   "tl": "Six towns",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d10-09",
+   "n": 10,
+   "towns": [
+    "Ohio Township"
+   ],
+   "kick": "Scheduled",
+   "topic": "School boards",
+   "g": "scheduled",
+   "d": "2026-12-01",
+   "t": "Work session, Tue Dec 1",
+   "b": "The work session agenda carries a four-year sub-lease with the Avonworth Girls Athletic Association for the Ohio Township ballfield on Nicholson Rd, for school softball, a proposal from ECS Mid-Atlantic, LLC for an asbestos and hazardous materials survey of a field house at a district athletic field, and $989,254.64 in November general fund bills to ratify. None of the three is marked for a vote that night.",
+   "s": "Agenda, Dec 1 work session and general purpose meeting",
+   "open": true,
+   "th": "avonworth-dec1",
+   "tl": "Avonworth SD · Ohio Township",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d10-10",
+   "n": 10,
+   "towns": [
+    "Franklin Park",
+    "McCandless"
+   ],
+   "kick": "On the agenda",
+   "topic": "School boards",
+   "g": "agenda",
+   "d": "2026-11-18",
+   "t": "Traffic work at NAI, Nov 18",
+   "b": "The agenda asked the board to accept three agreements McCandless requested for land development and traffic changes at NAI: a $43,720 traffic impact study proposal from HRG SCHRADERGROUP architecture, a $23,700 eastern driveway highway occupancy permit and $7,200 for flashing warning device plans and a permit.",
+   "s": "Agenda, Nov 18 combined meeting",
+   "open": true,
+   "th": "nasd-nov18",
+   "tl": "North Allegheny SD · McCandless, Franklin Park",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d10-11",
+   "n": 10,
+   "towns": [],
+   "kick": "Note",
+   "topic": "School boards",
+   "g": "note",
+   "d": "2026-11-30",
+   "t": "Other districts this week",
+   "b": "North Allegheny, North Hills and Shaler Area posted no new files.",
+   "s": "District board sites, collected Nov 26",
+   "open": false,
+   "th": null,
+   "tl": "School districts",
+   "ref": null,
+   "wk": false
+  },
   {
    "id": "d09-01",
    "n": 9,
