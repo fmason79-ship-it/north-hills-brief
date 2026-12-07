@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29",
+ "built": "2026-12-06",
  "towns": [
   "Franklin Park",
   "McCandless",
@@ -17,6 +17,12 @@
   "Food and drink"
  ],
  "issues": [
+  {
+   "n": 11,
+   "week": "2026-12-07",
+   "lead": "Ross commissioners are scheduled to vote Monday night on a 2027 budget and sewer rates that would raise the township's monthly sewer service charge from $1.50 to $4.00, along with a half-mill real estate tax increase.",
+   "pdf": "https://northhillsbrief.com/issues/weekly-docket-011.pdf"
+  },
   {
    "n": 10,
    "week": "2026-11-30",
@@ -79,6 +85,217 @@
   }
  ],
  "items": [
+  {
+   "id": "d11-01",
+   "n": 11,
+   "towns": [
+    "Ross"
+   ],
+   "kick": "Scheduled",
+   "topic": "Budgets and fees",
+   "g": "scheduled",
+   "d": "2026-12-07",
+   "t": "Budget, tax and sewer rates, Mon Dec 7",
+   "b": "Commissioners are scheduled to vote on Ordinance 2574, setting the real estate tax at 4.5 mills, up from 4; Ordinance 2575, the sewer rates; and Ordinance 2576, the budget. The township's treatment charge would go from $5.51 to $5.60 per 1,000 gallons. ALCOSAN's charges on the same bill would rise from $8.94 to $10.18 a month and from $12.75 to $14.55 per 1,000 gallons. The budget puts the general fund at $29,947,287, down from $30,187,816 in the November draft, and all six funds at $50,605,042, up $3,863,787 from this year's budget.",
+   "s": "Agenda, 2027 budget and Ordinances 2574 to 2576, Dec 7 packet",
+   "open": true,
+   "th": "ross-2027-budget",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d11-02",
+   "n": 11,
+   "towns": [
+    "Shaler"
+   ],
+   "kick": "Scheduled",
+   "topic": "Budgets and fees",
+   "g": "scheduled",
+   "d": "2026-12-08",
+   "t": "Budget and tax levy, Tue Dec 8",
+   "b": "Commissioners are scheduled to consider the 2027 budget and two ordinances: 2000, the tax levy, and 2001, budget appropriations. The agenda gives no figures for them. It also includes cutting Seel Field Development, LLC's bond for Seel Fields from $750,000 to $50,000 based on its infrastructure progress, a library facility assessment award, a drone program and the Fall Run Park playground.",
+   "s": "Agenda, Dec 8 regular meeting",
+   "open": true,
+   "th": "shaler-boc-dec8",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d11-03",
+   "n": 11,
+   "towns": [],
+   "kick": "Note",
+   "topic": "Property that changed hands",
+   "g": "note",
+   "d": "2026-12-07",
+   "t": "Deeds recorded Nov 17 through 19",
+   "b": "No sales print this week. The county's Nov 30 update added 11 deeds recorded in the six towns Nov 17 through 19, and the file hadn't changed by Dec 4. The county's data site was down for this build, so their property types weren't checked; any business sale among them prints next week.",
+   "s": "County deeds, in the file as updated Nov 30",
+   "open": false,
+   "th": null,
+   "tl": "Six towns",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d11-04",
+   "n": 11,
+   "towns": [
+    "Ross"
+   ],
+   "kick": "Note",
+   "topic": "Food and drink",
+   "g": "note",
+   "d": "2026-12-07",
+   "t": "Liquor licenses and food permits",
+   "b": "The PLCB's lists showed no new license applications or transfers in the six towns. A pending hotel license at 4575 McKnight Rd in Ross, off the list last week, is back on it, and seven licenses remain in safekeeping. No new county food permit was issued in the six towns this week.",
+   "s": "PLCB filings and county food permits, both checked Dec 4",
+   "open": false,
+   "th": null,
+   "tl": "Six towns",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d11-05",
+   "n": 11,
+   "towns": [
+    "Ross",
+    "West View"
+   ],
+   "kick": "Draft minutes",
+   "topic": "School boards",
+   "g": "draft",
+   "d": "2026-11-05",
+   "t": "Committee meeting with action, Nov 5",
+   "b": "Draft minutes show the board adopted Resolution 2026-06, which says it won't raise the real estate tax rate for 2027-28 by more than its 4.3% state index. It voted unanimously to turn down a $250 donation from North Hills Progressive Neighbors, which a board member identified as a political action committee. The Dec 3 agenda carried a first reading of Policy 702.2, which would bar the district and its fundraising groups from taking anything of value from political parties, committees, candidates, campaigns or advocacy groups.",
+   "s": "Nov 5 minutes and Dec 3 agenda, Dec 3 committee meeting packet",
+   "open": false,
+   "th": "nhsd-nov5",
+   "tl": "North Hills SD · Ross, West View",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d11-06",
+   "n": 11,
+   "towns": [],
+   "kick": "Note",
+   "topic": "School boards",
+   "g": "note",
+   "d": "2026-12-07",
+   "t": "Other districts this week",
+   "b": "Avonworth's Dec 1 board notes record no vote on the sub-lease, survey or bills listed here last week. North Allegheny's Dec 2 reorganization agenda lists officer elections and Beattie Career Center representatives among its items, and Shaler Area's Dec 2 agenda posts its finance, education and personnel items only as attachments we couldn't open.",
+   "s": "District board sites, collected Dec 3",
+   "open": false,
+   "th": "avonworth-dec1",
+   "tl": "School districts",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d11-07",
+   "n": 11,
+   "towns": [
+    "Ross"
+   ],
+   "kick": "Scheduled",
+   "topic": "Councils and boards",
+   "g": "scheduled",
+   "d": "2026-12-07",
+   "t": "Day care, Cenci's and a truck garage, Mon Dec 7",
+   "b": "Commissioners are scheduled to vote on Primrose Schools' day care at the former Club Julian, 101 Corbett Ct, with final site approval awaiting plans that answer the engineer's Nov 11 letter; revisions to RWC Ross Real Estate's site plan for Cenci's at 5510 Babcock Blvd; and conditional use for a truck repair shop at 1047 Perry Hwy for the applicant's own vehicles, where plans show a 2,500-square-foot garage, on the condition that trucks use Perry Hwy, not Graham Rd. The Planning Commission recommended all three, 8 to 0. A packet memo says Noble Environmental takes over trash and recycling Jan 1, with new carts delivered Dec 7 to 18 and recycling every other week.",
+   "s": "Agenda packet, Dec 7 combined meeting",
+   "open": true,
+   "th": "ross-pc-nov19",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d11-08",
+   "n": 11,
+   "towns": [
+    "Ross"
+   ],
+   "kick": "Draft minutes",
+   "topic": "Councils and boards",
+   "g": "draft",
+   "d": "2026-11-04",
+   "t": "Board of Commissioners, Nov 4",
+   "b": "Draft minutes show commissioners asked to see Ross/West View EMS's audited statements and draft 2027 budget to weigh the EMS fee increase, and asked for more review of the data center ordinance's noise standard and of whether community benefits and impact fees need their own ordinance. They approved an energy supply renewal with Chrislyn Energy Services, Inc. and a home bakery on Konzier Dr.",
+   "s": "Minutes in the Dec 7 packet, up for approval that night",
+   "open": false,
+   "th": "ross-data-center",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d11-09",
+   "n": 11,
+   "towns": [
+    "Shaler"
+   ],
+   "kick": "Draft minutes",
+   "topic": "Councils and boards",
+   "g": "draft",
+   "d": "2026-10-27",
+   "t": "Commissioners' committees, Oct 27",
+   "b": "Draft minutes show a Finance Committee motion to table access control until its next meeting. The committee sent the library facility assessment, with $15,000 budgeted, to the full board. Parks and Recreation did the same with a Stoneridge parking lot lease with the Evangelical Covenant Church; $11,500 is budgeted for repaving in 2027.",
+   "s": "Committee minutes, posted Dec 1; approval not yet on record",
+   "open": false,
+   "th": "shaler-committees-oct27",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d11-10",
+   "n": 11,
+   "towns": [
+    "Franklin Park"
+   ],
+   "kick": "Scheduled",
+   "topic": "Councils and boards",
+   "g": "scheduled",
+   "d": "2026-12-16",
+   "t": "Budget and tax rates, Wed Dec 16",
+   "b": "Council is scheduled to approve the 2027 budget, set 2027 tax rates and fees by resolution, enact Ordinance 698-2026 on e-bikes and other electric devices on borough property, and join the McCandless-Franklin Park Ambulance Authority in asking the state for $148,752 for its substation garages. The agenda gives no rates.",
+   "s": "Tentative agenda as of Dec 1, Dec 16 regular meeting",
+   "open": true,
+   "th": "fp-council-dec16",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d11-11",
+   "n": 11,
+   "towns": [
+    "Franklin Park",
+    "McCandless",
+    "Ohio Township",
+    "Ross",
+    "Shaler",
+    "West View"
+   ],
+   "kick": "Note",
+   "topic": "Councils and boards",
+   "g": "note",
+   "d": "2026-12-07",
+   "t": "Minutes not posted yet",
+   "b": "Minutes haven't posted for Franklin Park's Nov 17 and 18 and Dec 2, McCandless's Nov 9 and 23 and Dec 1 and 2, Ohio Township's Nov 2, Ross's Nov 16 and 19, Shaler's Nov 10, 12 and 24, or West View's Oct 14 and Nov 11 meetings.",
+   "s": "Town websites, collected Dec 4",
+   "open": false,
+   "th": "mccandless-2027-budget",
+   "tl": "Six towns",
+   "ref": null,
+   "wk": false
+  },
   {
    "id": "d10-01",
    "n": 10,
@@ -808,7 +1025,7 @@
    "t": "Ambulance fee by business size, Nov 4",
    "b": "A draft Ross ordinance would set the Ross/West View EMS fee at $80 a year per home and per apartment unit, and bill businesses by floor area, from $350 for up to 2,000 sq ft to $9,850 for more than 100,000 sq ft. It was on the agenda for introduction; the outcome prints when the minutes post.",
    "s": "Draft ordinance and 2027 fee schedule, Nov 4 committee packet",
-   "open": true,
+   "open": false,
    "th": "ross-ems-fee",
    "tl": null,
    "ref": null,
@@ -904,7 +1121,7 @@
    "t": "Data center ordinance up for introduction, Nov 4",
    "b": "The ordinance, a discussion draft last month, would allow data centers only as a conditional use in the I-1 general commercial and light industrial district, on lots of at least 20 acres, at least 1,000 feet from residential and C-1 districts and from schools, parks and other listed sites such as day cares and hospitals. Buildings would be capped at 40 feet plus 15 feet of roof equipment.",
    "s": "Draft ordinance, Nov 4 committee packet",
-   "open": true,
+   "open": false,
    "th": "ross-data-center",
    "tl": null,
    "ref": null,
@@ -1022,7 +1239,7 @@
    "t": "Committee meeting with action, Nov 5",
    "b": "The agenda carried Resolution 2026-06, which says the board won't raise any school tax for 2027-28 by more than its 4.3% state index, and a $287,720 bill from SitelogIQ Energy Services for the administration building roof. Outcomes print when the minutes post.",
    "s": "Agenda packet, Nov 5 committee meeting with action",
-   "open": true,
+   "open": false,
    "th": "nhsd-nov5",
    "tl": "North Hills SD · Ross, West View",
    "ref": null,
@@ -1231,7 +1448,7 @@
    "t": "Commissioners' committees, Oct 27",
    "b": "The agendas carried a proposed lease for the Stoneridge parking lot, a discussion of amending the open burning ordinance, access control for the municipal building and Public Works garage, and a request for proposals for a library facility assessment. Outcomes print when the minutes post.",
    "s": "Committee agendas, Oct 27",
-   "open": true,
+   "open": false,
    "th": "shaler-committees-oct27",
    "tl": null,
    "ref": null,
