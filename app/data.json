@@ -1,5 +1,5 @@
 {
- "built": "2026-12-06",
+ "built": "2026-12-13",
  "towns": [
   "Franklin Park",
   "McCandless",
@@ -17,6 +17,12 @@
   "Food and drink"
  ],
  "issues": [
+  {
+   "n": 12,
+   "week": "2026-12-14",
+   "lead": "McCandless council is scheduled to vote Monday night on raising the town's real estate tax from 1.236 to 1.736 mills for 2027, the lower of the two draft rates in the packet for its Dec 2 hearing.",
+   "pdf": "https://northhillsbrief.com/issues/weekly-docket-012.pdf"
+  },
   {
    "n": 11,
    "week": "2026-12-07",
@@ -85,6 +91,256 @@
   }
  ],
  "items": [
+  {
+   "id": "d12-01",
+   "n": 12,
+   "towns": [
+    "McCandless"
+   ],
+   "kick": "Scheduled",
+   "topic": "Budgets and fees",
+   "g": "scheduled",
+   "d": "2026-12-14",
+   "t": "Tax rate and budget, Mon Dec 14",
+   "b": "Council is scheduled to vote on Ordinance 1579, the 1.736-mill rate, and Ordinance 1577, the 2027 budget. The Dec 2 packet's other draft was 1.986 mills. The budget ordinance puts the general fund at $20,508,946, with $1,230,865 of it drawn from prior years' fund balance, and projects general fund balances of $11,860,988 at the end of 2027. Draft minutes of Nov 9 show the town manager told council that at the current rate of spending, the fund balance could be used up within five years.",
+   "s": "Agenda and Ordinances 1577 and 1579, Dec 14 Council packet; Nov 9 minutes, approval not yet on record",
+   "open": true,
+   "th": "mccandless-2027-budget",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d12-02",
+   "n": 12,
+   "towns": [
+    "Shaler"
+   ],
+   "kick": "Draft minutes",
+   "topic": "Budgets and fees",
+   "g": "draft",
+   "d": "2026-11-10",
+   "t": "Tax levy introduced, Nov 10",
+   "b": "Draft minutes show commissioners introduced Ordinance 2000, the tax levy, which the assistant manager said keeps the rate at 3.49 mills with no increase, and Ordinance 2001, budget appropriations, and set hearings on both for Dec 8.",
+   "s": "Nov 10 minutes, posted Dec 10; approval not yet on record",
+   "open": false,
+   "th": "shaler-boc-nov10",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d12-03",
+   "n": 12,
+   "towns": [
+    "West View"
+   ],
+   "kick": "On the agenda",
+   "topic": "Budgets and fees",
+   "g": "agenda",
+   "d": "2026-12-09",
+   "t": "Budget and tax rate, Dec 9",
+   "b": "Council had the 2027 budget and Ordinance 1533, keeping the tax rate at 7.8 mills, on its agenda, along with three state grant requests totaling $170,260.37 for a police vehicle, a dump truck and police radios.",
+   "s": "Agenda, Dec 9 regular meeting",
+   "open": true,
+   "th": "westview-council-dec9",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d12-04",
+   "n": 12,
+   "towns": [
+    "Ross"
+   ],
+   "kick": "Recorded Dec 3",
+   "topic": "Property that changed hands",
+   "g": "recorded",
+   "d": "2026-12-03",
+   "t": "Office building at 3372 Babcock Blvd",
+   "b": "The one- to two-story office and a vacant commercial parcel on Babcock Blvd sold together on one deed for $620,000, about 0.8 acre combined. The sale is dated Dec 1.",
+   "s": "County deed, recorded Dec 3; types and lot sizes from county assessments",
+   "open": false,
+   "th": null,
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d12-05",
+   "n": 12,
+   "towns": [
+    "Ross"
+   ],
+   "kick": "Note",
+   "topic": "Property that changed hands",
+   "g": "note",
+   "d": "2026-12-14",
+   "t": "Deeds recorded Nov 19 through Dec 8",
+   "b": "Two other Ross business properties moved on $1 deeds, not market sales: an apartment complex at 200-650 Stevens Dr, recorded Nov 19, and a commercial garage at 7504 McKnight Rd, recorded Dec 2. Counting them and the Babcock Blvd deed, the county has posted 134 deed records in the six towns for Nov 19 through Dec 8; the rest are residential.",
+   "s": "County deeds, in the file as updated Dec 13",
+   "open": false,
+   "th": null,
+   "tl": "Six towns",
+   "ref": [
+    "d12-04"
+   ],
+   "wk": false
+  },
+  {
+   "id": "d12-06",
+   "n": 12,
+   "towns": [
+    "Ohio Township"
+   ],
+   "kick": "Decided",
+   "topic": "School boards",
+   "g": "decided",
+   "d": "2026-12-07",
+   "t": "Regular meeting, Dec 7",
+   "b": "Approved, per the district's board notes: the four-year softball sub-lease with the Avonworth Girls Athletic Association for the Ohio Township ballfield on Nicholson Rd, ECS Mid-Atlantic, LLC's asbestos survey of a field house at a district athletic field, $989,254.64 in November general fund bills, and moving $1,000,000 of state grant money to the capital reserve for the high school roof.",
+   "s": "Board notes, Dec 7 regular meeting",
+   "open": false,
+   "th": "avonworth-dec1",
+   "tl": "Avonworth SD · Ohio Township",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d12-07",
+   "n": 12,
+   "towns": [],
+   "kick": "Note",
+   "topic": "School boards",
+   "g": "note",
+   "d": "2026-12-14",
+   "t": "Other districts this week",
+   "b": "We found no new agendas or minutes from North Allegheny, North Hills or Shaler Area as of Dec 10.",
+   "s": "District board sites, collected Dec 10",
+   "open": false,
+   "th": null,
+   "tl": "School districts",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d12-08",
+   "n": 12,
+   "towns": [
+    "McCandless"
+   ],
+   "kick": "Scheduled",
+   "topic": "Planning and zoning",
+   "g": "scheduled",
+   "d": "2026-12-14",
+   "t": "Zoning update Monday, Sheetz Wednesday",
+   "b": "Council is scheduled to vote Monday on Ordinance 1576, the update to the zoning code's permit, setback, building form and use rules. On Wednesday, Dec 16, Sheetz, Inc. is asking the Zoning Hearing Board for a special exception to allow automobile fueling at 9395 McKnight Rd, the former Outback Steakhouse property. A staff memo says a land development review would still follow if the board grants it.",
+   "s": "Agenda, Zoning Hearing Board agenda and staff memo, Dec 14 Council packet",
+   "open": true,
+   "th": "mccandless-zhb-dec16",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d12-09",
+   "n": 12,
+   "towns": [
+    "McCandless"
+   ],
+   "kick": "Permit issued Nov 4",
+   "topic": "Planning and zoning",
+   "g": "note",
+   "d": "2026-11-04",
+   "t": "UPMC Passavant kitchen renovation",
+   "b": "The town's November permit report lists a permit for interior renovations to a lower-level kitchen at UPMC Passavant, 9100 Babcock Blvd, with an estimated construction cost of $17,099,203. Mascaro Construction Company, LP is the contractor.",
+   "s": "November building permit report, Dec 14 Council packet",
+   "open": false,
+   "th": null,
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d12-10",
+   "n": 12,
+   "towns": [
+    "Shaler"
+   ],
+   "kick": "Scheduled",
+   "topic": "Planning and zoning",
+   "g": "scheduled",
+   "d": "2026-12-21",
+   "t": "838 Butler St, Mon Dec 21",
+   "b": "The Planning Commission is scheduled to take up 838 Butler LLC's lot consolidation and site development at 838 Butler St, in the General Commercial district.",
+   "s": "Agenda, Dec 21 Planning Commission",
+   "open": true,
+   "th": "shaler-pc-dec21",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d12-11",
+   "n": 12,
+   "towns": [
+    "Ohio Township"
+   ],
+   "kick": "Draft minutes",
+   "topic": "Councils and boards",
+   "g": "draft",
+   "d": "2026-11-02",
+   "t": "Board of Supervisors, Nov 2",
+   "b": "Draft minutes show the supervisors tabled Resolution 22-26, which would amend Ross/West View EMSA's fee schedule. They approved applying for a $1,000,000 state grant for improvements to the Ohio Township Park at Green Valley. The draft 2027 budget they were shown has no tax increase.",
+   "s": "Nov 2 minutes, collected Dec 11; approval not yet on record",
+   "open": false,
+   "th": null,
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d12-12",
+   "n": 12,
+   "towns": [
+    "Franklin Park",
+    "McCandless",
+    "Ohio Township",
+    "Ross",
+    "Shaler",
+    "West View"
+   ],
+   "kick": "Note",
+   "topic": "Councils and boards",
+   "g": "note",
+   "d": "2026-12-14",
+   "t": "Minutes not posted yet",
+   "b": "Minutes haven't posted for Franklin Park's Nov 17 and 18 and Dec 2, McCandless's Nov 23 and Dec 1 and 2, Ohio Township's Dec 7, Ross's Nov 16 and 19 and Dec 7, Shaler's Nov 12 and 24 and Dec 8, or West View's Nov 11 and Dec 9 meetings.",
+   "s": "Town websites, collected Dec 11",
+   "open": false,
+   "th": "mccandless-2027-budget",
+   "tl": "Six towns",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d12-13",
+   "n": 12,
+   "towns": [],
+   "kick": "Note",
+   "topic": "Food and drink",
+   "g": "note",
+   "d": "2026-12-14",
+   "t": "Liquor licenses and food permits",
+   "b": "The PLCB's lists showed no new license applications or transfers in the six towns, and seven licenses remain in safekeeping. No county food permit this week could be printed as a new business in the six towns.",
+   "s": "PLCB filings and county food permits, both checked Dec 11",
+   "open": false,
+   "th": null,
+   "tl": "Six towns",
+   "ref": null,
+   "wk": false
+  },
   {
    "id": "d11-01",
    "n": 11,
@@ -469,7 +725,7 @@
    "t": "Work session, Tue Dec 1",
    "b": "The work session agenda carries a four-year sub-lease with the Avonworth Girls Athletic Association for the Ohio Township ballfield on Nicholson Rd, for school softball, a proposal from ECS Mid-Atlantic, LLC for an asbestos and hazardous materials survey of a field house at a district athletic field, and $989,254.64 in November general fund bills to ratify. None of the three is marked for a vote that night.",
    "s": "Agenda, Dec 1 work session and general purpose meeting",
-   "open": true,
+   "open": false,
    "th": "avonworth-dec1",
    "tl": "Avonworth SD · Ohio Township",
    "ref": null,
@@ -778,7 +1034,7 @@
    "t": "Tax levy and budget ordinances, Nov 10",
    "b": "Commissioners had Ordinance 2000, the tax levy, and Ordinance 2001, budget appropriations, up for introduction. The agenda gives no figures; the outcome prints when the minutes post.",
    "s": "Agenda, Nov 10 regular meeting",
-   "open": true,
+   "open": false,
    "th": "shaler-boc-nov10",
    "tl": null,
    "ref": null,
@@ -1044,7 +1300,7 @@
    "t": "2027 budget presentation, Mon Nov 9",
    "b": "The proposed budget keeps the real estate tax rate unchanged for a 22nd year. It sets the general fund at $20,415,526 and draws $2,539,576 from the town's general fund balance to cover it.",
    "s": "Proposed 2027 budget, Nov 9 Council packet",
-   "open": true,
+   "open": false,
    "th": "mccandless-2027-budget",
    "tl": null,
    "ref": null,
