@@ -1,5 +1,5 @@
 {
- "built": "2026-12-13",
+ "built": "2026-12-20",
  "towns": [
   "Franklin Park",
   "McCandless",
@@ -17,6 +17,12 @@
   "Food and drink"
  ],
  "issues": [
+  {
+   "n": 13,
+   "week": "2026-12-21",
+   "lead": "The agenda for North Allegheny's Dec 16 school board meeting asked the board to accept $21.9 million in construction bids for additions and renovations at Hosack, Ingomar and Peebles elementary schools.",
+   "pdf": "https://northhillsbrief.com/issues/weekly-docket-013.pdf"
+  },
   {
    "n": 12,
    "week": "2026-12-14",
@@ -91,6 +97,221 @@
   }
  ],
  "items": [
+  {
+   "id": "d13-01",
+   "n": 13,
+   "towns": [
+    "Franklin Park"
+   ],
+   "kick": "On the agenda",
+   "topic": "Budgets and fees",
+   "g": "agenda",
+   "d": "2026-12-16",
+   "t": "Budget, tax rates and an ambulance grant, Dec 16",
+   "b": "Draft minutes of the Dec 2 work session show the 2027 budget was introduced and the tax millage will stay the same. The final agenda for Dec 16 asked council to approve the budget, adopt Resolution 1432-2026 fixing 2027 tax rates, and apply with the McCandless-Franklin Park Ambulance Authority for a $148,752 state grant to expand the authority's substation garages.",
+   "s": "Agenda as of Dec 15, Dec 16 regular meeting; Dec 2 work session minutes, approval not yet on record",
+   "open": true,
+   "th": "fp-council-dec16",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d13-02",
+   "n": 13,
+   "towns": [
+    "McCandless"
+   ],
+   "kick": "Draft minutes",
+   "topic": "Budgets and fees",
+   "g": "draft",
+   "d": "2026-11-23",
+   "t": "Tax rate split and two grant requests, Nov 23",
+   "b": "Draft minutes show council members' preferences ranged from no increase to three-quarters of a mill, so the solicitor advised drafting two ordinances, one for a half-mill increase and one for a three-quarter-mill increase, for the Dec 2 hearing. Council voted 7-0 to apply for two $1,000,000 state grants, one for a Fire Bureau ladder truck and one for Wall Park improvements.",
+   "s": "Nov 23 minutes, collected Dec 18; approval not yet on record",
+   "open": false,
+   "th": "mccandless-2027-budget",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d13-03",
+   "n": 13,
+   "towns": [
+    "Franklin Park",
+    "McCandless"
+   ],
+   "kick": "On the agenda",
+   "topic": "School boards",
+   "g": "agenda",
+   "d": "2026-12-16",
+   "t": "$21.9 million in elementary bids, Dec 16",
+   "b": "The agenda asked the board to accept bids totaling $5,693,000 for Hosack, $6,185,850 for Ingomar and $7,895,300 for Peebles, plus $2,162,000 for casework and fire protection at all three. The general construction contracts would go to Massaro Corporation at Hosack and Ingomar and to Dimarco Corporation Co. at Peebles. Nov 18 minutes, which the Dec 16 agenda lists as approved, show the board accepted the three campuses' land development plans, 8-1, and, unanimously, their stormwater agreements, an NAI traffic study agreement with a proposed cost of $43,720, and electricity and natural gas supply contracts with NRG Business Marketing LLC and Direct Energy Business LLC.",
+   "s": "Agenda, Dec 16 combined meeting; Nov 18 combined meeting minutes",
+   "open": true,
+   "th": "nasd-nov18",
+   "tl": "North Allegheny SD · McCandless, Franklin Park",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d13-04",
+   "n": 13,
+   "towns": [
+    "Shaler"
+   ],
+   "kick": "Draft minutes",
+   "topic": "School boards",
+   "g": "draft",
+   "d": "2026-11-18",
+   "t": "Crisis alert system, Nov 18",
+   "b": "Draft minutes show the board approved Centegix crisis alert and visitor management systems for Burchfield, Marzolf, Reserve and Scott primary schools, $201,600 over five years paid from a PCCD grant, and authorized HHSDR Architects and Engineers to prepare bid documents to replace the middle school computer labs' air handler.",
+   "s": "Nov 18 voting meeting minutes, attached to the Dec 2 agenda; approval not yet on record",
+   "open": false,
+   "th": null,
+   "tl": "Shaler Area SD · Shaler",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d13-05",
+   "n": 13,
+   "towns": [],
+   "kick": "Note",
+   "topic": "School boards",
+   "g": "note",
+   "d": "2026-12-21",
+   "t": "Other districts this week",
+   "b": "North Hills posted no new agendas or minutes as of Dec 17. Avonworth's only new file was its Nov 9 minutes; that meeting's business items printed Nov 16 from the district's board notes.",
+   "s": "District board sites, collected Dec 17",
+   "open": false,
+   "th": null,
+   "tl": "School districts",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d13-06",
+   "n": 13,
+   "towns": [],
+   "kick": "Note",
+   "topic": "Food and drink",
+   "g": "note",
+   "d": "2026-12-21",
+   "t": "Liquor licenses and food permits",
+   "b": "The PLCB's lists showed no new license applications or transfers in the six towns, and seven licenses remain in safekeeping. No county food permit this week could be printed as a new business in the six towns.",
+   "s": "PLCB filings and county food permits, both checked Dec 18",
+   "open": false,
+   "th": null,
+   "tl": "Six towns",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d13-07",
+   "n": 13,
+   "towns": [
+    "West View"
+   ],
+   "kick": "Recorded Dec 7",
+   "topic": "Property that changed hands",
+   "g": "recorded",
+   "d": "2026-12-07",
+   "t": "411 Perry Hwy and 710 Center Ave",
+   "b": "A convenience store with gas at 411 Perry Hwy and a retail building with apartments above at 710 Center Ave sold together on one deed for $1,360,000, about 0.7 acre combined. The sale is dated Nov 13; the deed reached the county's file after last week's issue.",
+   "s": "County deed, recorded Dec 7; types and lot sizes from county assessments",
+   "open": false,
+   "th": null,
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d13-08",
+   "n": 13,
+   "towns": [
+    "McCandless",
+    "Ross",
+    "West View"
+   ],
+   "kick": "Note",
+   "topic": "Property that changed hands",
+   "g": "note",
+   "d": "2026-12-21",
+   "t": "Deeds recorded Dec 9 through Dec 16",
+   "b": "Also recorded Dec 9: a house used as a store at 9150 Perry Hwy, McCandless, about 0.4 acre, sold for $444,000, and a commercial property at 228 Houston Rd, Ross, about 0.9 acre, sold for $380,000. In Ross, two commercial condominium parcels at 306 McKnight Park Dr sold on one deed for $60,000, recorded Dec 14, and a unit at 1002A McKnight Park Dr sold for $80,000, recorded Dec 15. Counting these, the county has posted 28 deed records in the six towns for Dec 9 through Dec 16; the rest are residential. Another 19 records dated Nov 19 through Dec 8 reached the file after last week's count, the two West View records among them.",
+   "s": "County deeds, in the file as updated Dec 20",
+   "open": false,
+   "th": null,
+   "tl": "Six towns",
+   "ref": [
+    "d13-07"
+   ],
+   "wk": false
+  },
+  {
+   "id": "d13-09",
+   "n": 13,
+   "towns": [
+    "Ross"
+   ],
+   "kick": "On the agenda",
+   "topic": "Planning and zoning",
+   "g": "agenda",
+   "d": "2026-12-17",
+   "t": "Sheetz rebuild at 3025 Babcock Blvd, Dec 17",
+   "b": "The Planning Commission agenda listed Sheetz, Inc.'s request to revise its previously approved site plan at 3025 Babcock Blvd. Its stormwater report describes demolishing and redeveloping the site with a new building, gas canopy, underground storage tank and car wash on the 5.01-acre parcel.",
+   "s": "Agenda and stormwater report, Dec 17 Planning Commission",
+   "open": true,
+   "th": "ross-pc-dec17",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d13-10",
+   "n": 13,
+   "towns": [
+    "Franklin Park"
+   ],
+   "kick": "Draft minutes",
+   "topic": "Councils and boards",
+   "g": "draft",
+   "d": "2026-11-18",
+   "t": "Public Works building awarded, Nov 18",
+   "b": "Draft minutes show council awarded Stonemile Group, LLC of Canonsburg, the sole bidder, $601,970 for a 60-by-40-foot steel Public Works building with a retaining wall. Council also introduced Ordinance 698-2026, on e-bikes and other micromobility devices on borough property. Dec 2 work session minutes say that ordinance should be amended, tabled and advertised again; the final Dec 16 agenda still listed it for enactment.",
+   "s": "Nov 18 regular meeting and Dec 2 work session minutes; approval not yet on record",
+   "open": false,
+   "th": "fp-public-works",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d13-11",
+   "n": 13,
+   "towns": [
+    "Franklin Park",
+    "McCandless",
+    "Ohio Township",
+    "Ross",
+    "Shaler",
+    "West View"
+   ],
+   "kick": "Note",
+   "topic": "Councils and boards",
+   "g": "note",
+   "d": "2026-12-21",
+   "t": "Minutes not posted yet",
+   "b": "Minutes haven't posted for Franklin Park's Nov 17 and Dec 16, McCandless's Dec 1, 2 and 14 and the Dec 16 Zoning Hearing Board, Ohio Township's Dec 7, Ross's Nov 16 and 19 and Dec 7 and 17, Shaler's Nov 12 and 24 and Dec 8, or West View's Nov 11 and Dec 9 meetings.",
+   "s": "Town websites, collected Dec 18",
+   "open": false,
+   "th": "mccandless-2027-budget",
+   "tl": "Six towns",
+   "ref": null,
+   "wk": false
+  },
   {
    "id": "d12-01",
    "n": 12,
@@ -682,7 +903,7 @@
    "t": "Borough Council, Nov 18",
    "b": "The final agenda added introductions of Ordinance 698-2026, on e-bikes and other electric devices on borough property, and Ordinance 699-2026, on wireless facilities and on solar panels on residential accessory structures, plus a motion to approve a settlement agreement in a land use appeal. It dropped a motion to accept a CircleK Car Wash proposal. Draft minutes of the Nov 4 work session say the $500,000 grant for the Public Works building expires in August or September 2027, and the borough would need $100,000 more for a 60-by-40-foot building and retaining wall.",
    "s": "Agenda as of Nov 17, Nov 18 regular meeting; Nov 4 work session minutes",
-   "open": true,
+   "open": false,
    "th": "fp-public-works",
    "tl": null,
    "ref": null,
@@ -745,7 +966,7 @@
    "t": "Traffic work at NAI, Nov 18",
    "b": "The agenda asked the board to accept three agreements McCandless requested for land development and traffic changes at NAI: a $43,720 traffic impact study proposal from HRG SCHRADERGROUP architecture, a $23,700 eastern driveway highway occupancy permit and $7,200 for flashing warning device plans and a permit.",
    "s": "Agenda, Nov 18 combined meeting",
-   "open": true,
+   "open": false,
    "th": "nasd-nov18",
    "tl": "North Allegheny SD · McCandless, Franklin Park",
    "ref": null,
@@ -781,7 +1002,7 @@
    "t": "Tax rate and budget hearing, Mon Nov 23",
    "b": "The budget presented Nov 9 left the rate unchanged. The manager's Nov 18 memo says 1.736 mills would bring in about $1.4 million more and cost a home at the median assessed value of $193,000 another $96.50 a year, and it proposes capital cuts, the largest $725,000 for creating Pontiac Park. Council is scheduled to discuss and possibly act on the rate, hold the 2027 budget hearing and vote on two $1,000,000 state grant requests, for a fire ladder truck and Wall Park. A millage hearing is set for Dec 2 and budget adoption for Dec 14.",
    "s": "Agenda, manager's memo, draft budget ordinance and resolutions, Nov 23 Council packet",
-   "open": true,
+   "open": false,
    "th": "mccandless-2027-budget",
    "tl": null,
    "ref": null,
@@ -960,7 +1181,7 @@
    "t": "Combined meeting, Nov 18",
    "b": "The agenda asked the board to accept McCandless's Oct 27 conditions of approval for the senior high school plan, and to approve three-year NRG Business Marketing electricity contracts and a 20-month Direct Energy Business gas contract at $3.187 per dekatherm.",
    "s": "Agenda, Nov 18 combined meeting",
-   "open": true,
+   "open": false,
    "th": "nasd-nov18",
    "tl": "North Allegheny SD · McCandless, Franklin Park",
    "ref": null,
@@ -1416,7 +1637,7 @@
    "t": "Borough Council, Wed Nov 18",
    "b": "Council is scheduled to vote on a $601,970 contract with Stonemile Group of Canonsburg, the only bidder, to design and build a 60-by-40-foot steel Public Works building with a retaining wall. It's also scheduled to vote on the Northland library's 2027 budget, with the borough paying up to $431,665.",
    "s": "Tentative agenda, Nov 18, as of Nov 3",
-   "open": true,
+   "open": false,
    "th": "fp-public-works",
    "tl": null,
    "ref": null,
