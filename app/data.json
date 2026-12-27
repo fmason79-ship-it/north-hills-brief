@@ -1,5 +1,5 @@
 {
- "built": "2026-12-20",
+ "built": "2026-12-27",
  "towns": [
   "Franklin Park",
   "McCandless",
@@ -17,6 +17,12 @@
   "Food and drink"
  ],
  "issues": [
+  {
+   "n": 14,
+   "week": "2026-12-28",
+   "lead": "Draft minutes show McCandless council voted 5-2 on Dec 2 to have the town manager write the 2027 tax ordinance at 1.736 mills, half a mill above today's rate, after a motion for 1.986 mills failed.",
+   "pdf": "https://northhillsbrief.com/issues/weekly-docket-014.pdf"
+  },
   {
    "n": 13,
    "week": "2026-12-21",
@@ -97,6 +103,199 @@
   }
  ],
  "items": [
+  {
+   "id": "d14-01",
+   "n": 14,
+   "towns": [
+    "McCandless"
+   ],
+   "kick": "Draft minutes",
+   "topic": "Budgets and fees",
+   "g": "draft",
+   "d": "2026-12-02",
+   "t": "Council picks 1.736 mills for its tax ordinance, Dec 2",
+   "b": "Draft minutes show that after the hearing on Ordinance 1579, council rejected, 3-4, a motion directing the town manager to prepare it at 1.986 mills, then passed, 5-2, a motion for 1.736 mills, up from 1.236 mills now. The manager listed $1.4 million in capital cuts, the largest $600,000 of the $750,000 for Pontiac Park's first phase. He said $150,000 stays in that line for a sinkhole from a failed pipe that could cost $300,000 to $500,000 to fix. The rate and the 2027 budget were scheduled for a vote Dec 14.",
+   "s": "Dec 2 special meeting minutes, collected Dec 25, approval not yet on record; current rate from the Dec 2 packet",
+   "open": false,
+   "th": "mccandless-2027-budget",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d14-02",
+   "n": 14,
+   "towns": [
+    "West View"
+   ],
+   "kick": "Draft minutes",
+   "topic": "Budgets and fees",
+   "g": "draft",
+   "d": "2026-11-11",
+   "t": "A proposed 2027 budget with no tax increase, Nov 11",
+   "b": "Draft minutes of the Nov 11 budget workshop show a proposed 2027 budget of $5,562,900 with no tax increase, keeping the rate at 7.80 mills. Counting money from prior years for building projects, the general fund totals $9,612,900. Of the borough's $5,000,000 bond, an estimated $4,042,086.46 remains, with costs so far including the purchase of 400 and 403 Perry Hwy, and the draft sets aside $3,800,000 for construction and $250,000 for professional fees, together $7,913.54 more than that balance.",
+   "s": "Nov 11 budget workshop minutes, collected Dec 25; approval not yet on record",
+   "open": false,
+   "th": "westview-council-nov11",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d14-03",
+   "n": 14,
+   "towns": [
+    "Ohio Township"
+   ],
+   "kick": "Scheduled",
+   "topic": "School boards",
+   "g": "scheduled",
+   "d": "2027-01-05",
+   "t": "Tax increase limit on the agenda, Tue Jan 5",
+   "b": "The work session agenda carries Resolution 20270112-B, which would limit any increase in the district's 2027-28 real estate tax rate to the index of 3.6%, and $631,535.50 in December general fund bills to ratify. Only staff appointments and a volunteer coach approval are marked for a vote that night.",
+   "s": "Agenda, Jan 5 work session",
+   "open": true,
+   "th": "avonworth-ws-jan5",
+   "tl": "Avonworth SD · Ohio Township",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d14-04",
+   "n": 14,
+   "towns": [],
+   "kick": "Note",
+   "topic": "School boards",
+   "g": "note",
+   "d": "2026-12-28",
+   "t": "Other districts this week",
+   "b": "Avonworth also posted minutes for six meetings from Sept 8 through Nov 2; the Oct 13 business items printed earlier from the district's board notes. North Allegheny, North Hills and Shaler Area posted no new agendas or minutes as of Dec 24.",
+   "s": "District board sites, collected Dec 24",
+   "open": false,
+   "th": null,
+   "tl": "School districts",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d14-05",
+   "n": 14,
+   "towns": [],
+   "kick": "Note",
+   "topic": "Food and drink",
+   "g": "note",
+   "d": "2026-12-28",
+   "t": "Liquor licenses and food permits",
+   "b": "No liquor license in the six towns changed status on the PLCB's lists this week; seven are still in safekeeping. The county's food permits held no new business in the six towns that could be printed.",
+   "s": "PLCB filings and county food permits, both checked Dec 25",
+   "open": false,
+   "th": null,
+   "tl": "Six towns",
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d14-06",
+   "n": 14,
+   "towns": [
+    "West View"
+   ],
+   "kick": "Recorded Dec 15",
+   "topic": "Property that changed hands",
+   "g": "recorded",
+   "d": "2026-12-15",
+   "t": "186 Perry Hwy",
+   "b": "A commercial garage property at 186 Perry Hwy, about 2 acres, sold for $725,000. The sale is dated Dec 8; the deed reached the county's file after last week's issue.",
+   "s": "County deed, recorded Dec 15; type and lot size from county assessments",
+   "open": false,
+   "th": null,
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d14-07",
+   "n": 14,
+   "towns": [
+    "West View"
+   ],
+   "kick": "Note",
+   "topic": "Property that changed hands",
+   "g": "note",
+   "d": "2026-12-28",
+   "t": "Deeds recorded Dec 17 through Dec 21",
+   "b": "The county has posted 31 deed records in the six towns for Dec 17 through Dec 21, all residential. Another 30 records dated Nov 19 through Dec 16 reached the file after last week's count, the Perry Hwy deed among them, and the county corrected the date on one more.",
+   "s": "County deeds on the Western Pennsylvania Regional Data Center, as updated Dec 27",
+   "open": false,
+   "th": null,
+   "tl": "Six towns",
+   "ref": [
+    "d14-06"
+   ],
+   "wk": false
+  },
+  {
+   "id": "d14-08",
+   "n": 14,
+   "towns": [
+    "West View"
+   ],
+   "kick": "Draft minutes",
+   "topic": "Councils and boards",
+   "g": "draft",
+   "d": "2026-11-11",
+   "t": "EMS fees and a small-business alliance, Nov 11",
+   "b": "Draft minutes show Ross/West View EMSA presented its proposed 2027 EMS fee increase; the minutes give no amount. Council approved the Youngblood Paving and A. Merante Contracting payments listed here Nov 16 and Resolution 1612, joining North Boroughs Forward, a regional effort that promotes small businesses through marketing and Artist Night Market events.",
+   "s": "Nov 11 regular meeting minutes, collected Dec 25; approval not yet on record",
+   "open": false,
+   "th": "westview-council-nov11",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d14-09",
+   "n": 14,
+   "towns": [
+    "McCandless"
+   ],
+   "kick": "Note",
+   "topic": "Councils and boards",
+   "g": "note",
+   "d": "2026-12-28",
+   "t": "Fence variance granted",
+   "b": "Draft minutes show the McCandless Zoning Hearing Board granted the Doral Dr front-yard fence variance, 3-0, on Oct 28.",
+   "s": "Town websites, collected Dec 25",
+   "open": false,
+   "th": "mccandless-zhb-oct28",
+   "tl": null,
+   "ref": null,
+   "wk": false
+  },
+  {
+   "id": "d14-10",
+   "n": 14,
+   "towns": [
+    "Franklin Park",
+    "McCandless",
+    "Ohio Township",
+    "Ross",
+    "Shaler",
+    "West View"
+   ],
+   "kick": "Note",
+   "topic": "Councils and boards",
+   "g": "note",
+   "d": "2026-12-28",
+   "t": "Minutes not posted yet",
+   "b": "Minutes haven't posted for Franklin Park's Nov 17 and Dec 16, McCandless's Dec 1 and 14 and the Dec 16 Zoning Hearing Board, Ohio Township's Dec 7, Ross's Nov 16 and 19 and Dec 7 and 17, Shaler's Nov 12 and 24 and Dec 8 and 21, or West View's Dec 9 meetings. None of the six towns lists a meeting this week, and no January agendas have posted.",
+   "s": "Town websites, collected Dec 25",
+   "open": false,
+   "th": "mccandless-2027-budget",
+   "tl": "Six towns",
+   "ref": null,
+   "wk": false
+  },
   {
    "id": "d13-01",
    "n": 13,
@@ -786,7 +985,7 @@
    "t": "Tax rate hearing, Wed Dec 2",
    "b": "Council holds a special meeting with a public hearing on the ordinance that sets the 2027 real estate tax, tentatively numbered 1579. The packet carries two drafts, one at 1.736 mills and one at 1.986 mills, against 1.236 mills now, and the motion on the agenda leaves the rate blank. The manager's Nov 18 memo says 1.986 mills would bring in about $2.1 million more and cost a home at the median assessed value of $193,000 another $144.75 a year. Both drafts are written to be enacted Dec 14. The memo puts the deficit in the proposed 2027 town budget at $5,411,076, to be covered from a fund balance it projects at $15,523,651 at the end of this year. With the proposed capital cuts, it says the deficit would fall to $2,606,734 at 1.736 mills or $1,904,562 at 1.986 mills, and that covering it with no cuts would take a rate of 3.14 mills.",
    "s": "Agenda, manager's memo and two draft ordinances, Dec 2 special meeting",
-   "open": true,
+   "open": false,
    "th": "mccandless-2027-budget",
    "tl": null,
    "ref": null,
@@ -1274,7 +1473,7 @@
    "t": "EMS fee presentation, Nov 11",
    "b": "Ross/West View EMSA was on the agenda to present a proposed increase in EMS fees for 2027. Council also had a $21,058.84 payment to Youngblood Paving for the 2026 paving program and a $25,160.75 Sewer Authority payment to A. Merante Contracting for the 2025 storm sewer project.",
    "s": "Agenda, Nov 11 regular meeting",
-   "open": true,
+   "open": false,
    "th": "westview-council-nov11",
    "tl": null,
    "ref": null,
@@ -2022,7 +2221,7 @@
    "t": "Zoning Hearing Board, Wed Oct 28",
    "b": "The board is scheduled to hear one appeal: a resident on Doral Dr is asking to put a 4.5-foot fence in a front yard.",
    "s": "Agenda, Oct 28",
-   "open": true,
+   "open": false,
    "th": "mccandless-zhb-oct28",
    "tl": null,
    "ref": null,
